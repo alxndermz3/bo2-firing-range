@@ -1,0 +1,5 @@
+# map zones are in the release download
+*.ff
+*.sabl
+release/
+*.log
